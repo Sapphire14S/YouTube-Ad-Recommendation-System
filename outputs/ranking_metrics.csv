@@ -1,0 +1,9 @@
+method,mean_proxy_click,top1_oracle_match
+Uniform random category,0.240492382020783,0.125
+Favourite category,0.8284379580893932,1.0
+Logistic Regression,0.8284379580893932,1.0
+KNN,0.8240152273800992,0.9933333333333333
+Distance-Weighted KNN,0.8217584898275795,0.99
+Gaussian Naive Bayes,0.8284379580893932,1.0
+CART Decision Tree,0.8284379580893932,1.0
+MLP (Backpropagation),0.8239252157102802,0.9933333333333333

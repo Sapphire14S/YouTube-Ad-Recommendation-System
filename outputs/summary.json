@@ -1,0 +1,24 @@
+{
+  "rows": 18000,
+  "clicks": 4288,
+  "missing": 0,
+  "train": 14400,
+  "test": 3600,
+  "test_clicks": 858,
+  "match_rate": 0.8261072261072261,
+  "nonmatch_rate": 0.1586881110059918,
+  "pca_variance": [
+    0.057265225320605545,
+    0.053097846735981426
+  ],
+  "profile": {
+    "age": 25,
+    "gender": "Female",
+    "device": "Mobile",
+    "daily_watch_minutes": 120,
+    "favourite_category": "Education",
+    "time_of_day": "Morning",
+    "ad_length_seconds": 20,
+    "ad_type": "Skippable"
+  }
+}

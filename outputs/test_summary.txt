@@ -1,0 +1,10 @@
+Verified on the complete 18,000-row generated dataset.
+Original uploaded CSV matches regenerated CSV exactly.
+All six classifiers passed sanity_check.py, including tied-score AUC, ROC integration, split integrity, prediction and ranking checks, K-Means and PCA.
+Python syntax compilation passed.
+Streamlit is not installed in this verification environment; the live app and deployment were not tested.
+
+Python 3.13.5
+NumPy 2.3.5
+Pandas 2.2.3
+Matplotlib 3.10.8
