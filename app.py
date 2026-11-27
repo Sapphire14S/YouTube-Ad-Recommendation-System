@@ -68,7 +68,7 @@ div[data-testid="stMetricValue"] * {
 }
 </style>
 """,unsafe_allow_html=True)
-st.markdown('<div class="hero"><h1>▶ YouTube Ad Recommendation System</h1><p>CS306 Machine Learning Mini Project · Personalized ad click prediction and category ranking</p></div>',unsafe_allow_html=True)
+st.markdown('<div class="hero"><h1>▶ YouTube Ad Recommendation System</h1><p>CS306 Machine Learning Mini-Project · Personalized ad click prediction and category ranking</p></div>',unsafe_allow_html=True)
 with st.spinner("Training the manually implemented ML models..."):
     @st.cache_resource
     def load_bundle(): return train_all()
